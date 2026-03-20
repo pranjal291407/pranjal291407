@@ -1,16 +1,15 @@
-## Hi there 👋
+## Hi there!!
+# I am Pranjal Behera
 
-<!--
-**pranjal291407/pranjal291407** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Branch:** [BTECH-COMPUTER SCIENCE ENGINEERING]  
+**Year:** [1st YEAR,Batch of 2025]
+**College:** [VIT BHOPAL UNIVERSITY]
 
-Here are some ideas to get you started:
+## About Me
+I am an undergraduate student with a keen interest in Artificial Intelligence and Machine Learning. I am particularly interested in applying theoretical concepts to solve real-world problems through practical and interactive projects.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Learning Goals
+I aim to build a strong foundation in AI and ML, improve my problem-solving skills, and gain hands-on experience in developing user-friendly applications using Python and modern tools.
+
+---
+Thank you for visiting my profile.

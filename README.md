@@ -6,10 +6,10 @@
 **College:** [VIT BHOPAL UNIVERSITY]
 
 ## About Me
-I am an undergraduate student with a keen interest in Artificial Intelligence and Machine Learning. I am particularly interested in applying theoretical concepts to solve real-world problems through practical and interactive projects.
+I am an undergraduate student currently exploring new things and technologies. I am particularly interested in applying theoretical concepts to solve real-world problems through practical and interactive projects.
 
 ## Learning Goals
-I aim to build a strong foundation in AI and ML, improve my problem-solving skills, and gain hands-on experience in developing user-friendly applications using Python and modern tools.
+I aim to build a strong foundation in AI ML and Development, improve my problem-solving skills, and gain hands-on experience in developing user-friendly applications using Python and modern tools.
 
 ---
 Thank you for visiting my profile.
